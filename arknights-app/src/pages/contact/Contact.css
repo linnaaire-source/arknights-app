@@ -1,0 +1,250 @@
+.contact-main {
+  flex: 1;
+  padding-bottom: 2rem;
+}
+
+.contact-hero {
+  background: linear-gradient(135deg, #1a1f3a 0%, #2d3561 100%);
+  padding: 3rem 2rem;
+  text-align: center;
+  border-bottom: 3px solid #00d4ff;
+}
+
+.contact-content {
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+}
+
+.section-heading {
+  font-size: 2rem;
+  color: #00d4ff;
+  margin-bottom: 2rem;
+  text-shadow: 0 0 15px rgba(0, 212, 255, 0.3);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+.contact-info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.info-card {
+  background: linear-gradient(135deg, #1e2542 0%, #2a3159 100%);
+  padding: 1.5rem;
+  border-radius: 10px;
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.info-card:hover {
+  border-color: #00d4ff;
+  transform: translateX(5px);
+  box-shadow: 0 5px 20px rgba(0, 212, 255, 0.2);
+}
+
+.info-icon {
+  font-size: 2.5rem;
+  min-width: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.info-content {
+  flex: 1;
+}
+
+.info-title {
+  color: #00d4ff;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.info-text {
+  color: #b8c5db;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.contact-form-section {
+  background: linear-gradient(135deg, #1e2542 0%, #2a3159 100%);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 2px solid rgba(0, 212, 255, 0.2);
+}
+
+.success-message {
+  background: rgba(0, 212, 100, 0.2);
+  border: 2px solid #00d464;
+  color: #00ff88;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-label {
+  color: #00d4ff;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.form-input,
+.form-textarea {
+  background: rgba(13, 17, 38, 0.6);
+  border: 2px solid rgba(0, 212, 255, 0.3);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  color: #ffffff;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: #00d4ff;
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.3);
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: #6a7a9a;
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.submit-button {
+  background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+  color: #0d1126;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.submit-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 212, 255, 0.4);
+}
+
+.submit-button:active {
+  transform: translateY(-1px);
+}
+
+.map-section {
+  margin-top: 3rem;
+}
+
+@media (max-width: 968px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-hero {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .contact-content {
+    padding: 0 1.5rem;
+    margin: 2rem auto;
+  }
+
+  .section-heading {
+    font-size: 1.8rem;
+  }
+
+  .info-card {
+    padding: 1.2rem;
+  }
+
+  .info-icon {
+    font-size: 2rem;
+    min-width: 40px;
+  }
+
+  .info-title {
+    font-size: 1.1rem;
+  }
+
+  .contact-form-section {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-hero {
+    padding: 2rem 1rem;
+  }
+
+  .contact-content {
+    padding: 0 1rem;
+  }
+
+  .section-heading {
+    font-size: 1.5rem;
+  }
+
+  .info-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+  }
+
+  .info-icon {
+    font-size: 2.5rem;
+  }
+
+  .contact-form-section {
+    padding: 1.2rem;
+  }
+
+  .form-input,
+  .form-textarea {
+    padding: 0.75rem;
+    font-size: 0.95rem;
+  }
+
+  .submit-button {
+    padding: 0.85rem 1.5rem;
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,128 @@
+.operator-card {
+  background: linear-gradient(135deg, #1e2542 0%, #2a3159 100%);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.operator-card:hover {
+  transform: translateY(-8px);
+  border-color: #00d4ff;
+  box-shadow: 0 8px 25px rgba(0, 212, 255, 0.3);
+}
+
+.operator-image-container {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.operator-image {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+}
+
+.operator-placeholder {
+  font-size: 4rem;
+  color: #00d4ff;
+  font-weight: bold;
+  text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+}
+
+.operator-rarity {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 0.25rem 0.5rem;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+.operator-info {
+  padding: 1.5rem;
+}
+
+.operator-name {
+  color: #00d4ff;
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+  font-weight: bold;
+}
+
+.operator-role-badge {
+  display: inline-block;
+  background: rgba(0, 212, 255, 0.2);
+  color: #00d4ff;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  border: 1px solid rgba(0, 212, 255, 0.4);
+}
+
+.operator-faction {
+  color: #b8c5db;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+  font-style: italic;
+}
+
+.operator-description {
+  color: #8a9ab8;
+  line-height: 1.6;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .operator-image-container {
+    height: 180px;
+  }
+
+  .operator-placeholder {
+    font-size: 3rem;
+  }
+
+  .operator-info {
+    padding: 1.2rem;
+  }
+
+  .operator-name {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .operator-card {
+    border-radius: 10px;
+  }
+
+  .operator-image-container {
+    height: 150px;
+  }
+
+  .operator-placeholder {
+    font-size: 2.5rem;
+  }
+
+  .operator-info {
+    padding: 1rem;
+  }
+
+  .operator-name {
+    font-size: 1.1rem;
+  }
+
+  .operator-description {
+    font-size: 0.85rem;
+  }
+}
